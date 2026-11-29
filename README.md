@@ -120,6 +120,7 @@ Válidas una vez publicado y verificado el sitio en `https://herzsa.net/`:
 | Android | 1.5.5 | `assets/descargas/HerzSA-TV-1.5.5.apk` (4.7 MB) | `Herzsanet_Iptv_apli/herzsa-tv-android/releases/` |
 | Roku | 1.1.2 | `assets/descargas/HerzSA-TV-Roku-1.1.2.zip` (1 MB) | `Herzsanet_Iptv_apli/herzsa-tv-roku/releases/` |
 | Samsung (Tizen) | 1.1.2 | `assets/descargas/HerzSA-TV-Samsung-1.1.2-proyecto.zip` y `.wgt` sin firmar (0.7 MB) | `Herzsanet_Iptv_apli/herzsa-tv-samsung/releases/` |
+| LG (webOS / webOS Hub) | 1.0.0 | `assets/descargas/HerzSA-TV-LG-1.0.0.ipk` (0.8 MB), `HerzSA-TV-LG-Guia-ilustrada.pdf` y `webOS.Dev.Manager_1.99.21_x64_en-US.msi` (14 MB; copia del instalador de github.com/webosbrew/dev-manager-desktop, Apache 2.0) | `Herzsanet_Iptv_apli/herzsa-tv-lg/releases/`; guía con `herzsa-tv-lg/ops/guia/` |
 | Windows | 1.3.2 | Enlace al panel: `https://control-isp.herdzsa.net/static/downloads/windows/HerzSA-TV-Windows-1.3.2.exe` | El `.exe` pesa 117 MB y GitHub no admite archivos de más de 100 MB en un repositorio |
 
 Para publicar una versión nueva: copie el archivo a `assets/descargas/` (o cambie el enlace de Windows), borre el anterior y actualice en `herzsa-tv/descargar/index.html` el nombre del archivo, la versión, el tamaño y la huella SHA-256 (`sha256sum archivo`), y la versión que se menciona en `herzsa-tv/index.html` y en los avisos de privacidad.
