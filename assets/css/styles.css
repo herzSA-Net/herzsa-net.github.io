@@ -29,8 +29,6 @@
   --line-orange: #FBD9BC;
   --tint-pink: #FDEDF3;
   --line-pink: #F4C3D4;
-  --tint-teal: #E6F6F6;
-  --line-teal: #B5E3E3;
 
   /* Superficies (claro) */
   --bg: #F5F8FC;
@@ -70,7 +68,7 @@
     --focus: #7CB8FF;
     --check: #4CCB78;
     --tint-blue: #11284A; --tint-green: #0F2B22; --tint-purple: #1E1A44; --tint-orange: #2E1F14; --tint-indigo: #142449;
-    --line-blue: #23497E; --line-green: #1F5A3C; --line-purple: #3D3378; --line-orange: #5F3B1E; --tint-pink: #2E1420; --line-pink: #6A2B45; --tint-teal: #0E2A2C; --line-teal: #1E5A5D;
+    --line-blue: #23497E; --line-green: #1F5A3C; --line-purple: #3D3378; --line-orange: #5F3B1E; --tint-pink: #2E1420; --line-pink: #6A2B45;
     --pending-bg: #3A2E0E; --pending-text: #FFD978; --pending-border: #7A6221;
     --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 12px 30px -12px rgba(0, 0, 0, .6);
     --shadow-lg: 0 24px 60px -20px rgba(0, 0, 0, .7);
@@ -89,7 +87,7 @@
   --focus: #7CB8FF;
   --check: #4CCB78;
   --tint-blue: #11284A; --tint-green: #0F2B22; --tint-purple: #1E1A44; --tint-orange: #2E1F14; --tint-indigo: #142449;
-  --line-blue: #23497E; --line-green: #1F5A3C; --line-purple: #3D3378; --line-orange: #5F3B1E; --tint-pink: #2E1420; --line-pink: #6A2B45; --tint-teal: #0E2A2C; --line-teal: #1E5A5D;
+  --line-blue: #23497E; --line-green: #1F5A3C; --line-purple: #3D3378; --line-orange: #5F3B1E; --tint-pink: #2E1420; --line-pink: #6A2B45;
   --pending-bg: #3A2E0E; --pending-text: #FFD978; --pending-border: #7A6221;
   --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 12px 30px -12px rgba(0, 0, 0, .6);
   --shadow-lg: 0 24px 60px -20px rgba(0, 0, 0, .7);
@@ -1879,21 +1877,7 @@ kbd { font: 700 .82em var(--font); padding: .1em .45em; border: 1px solid var(--
 .dl-card--pink { background: var(--tint-pink); border-color: var(--line-pink); } .dl-card--pink .dl-card__head > svg { color: #B00D45; }
 .hash-rows__name--pink svg { color: #B00D45; }
 .tv-dev--pink { background: var(--tint-pink); border-color: var(--line-pink); } .tv-dev--pink .tv-dev__head svg { color: #B00D45; }
-
-/* ---------- Hisense (VIDAA) ---------- */
-.guide2--solo { grid-template-columns: 1fr; }
-.dl-platforms { grid-template-columns: repeat(6, minmax(0, 175px)); gap: 1rem; }
-@media (max-width: 1200px) { .dl-platforms { grid-template-columns: repeat(3, minmax(0, 230px)); } }
-@media (max-width: 980px) { .dl-platforms { grid-template-columns: repeat(2, minmax(0, 230px)); } }
-@media (max-width: 560px) { .dl-platforms { grid-template-columns: 1fr; gap: .6rem; } }
-.seg { grid-template-columns: repeat(6, minmax(0, 1fr)); flex-basis: 960px; }
-.btn--teal { background: linear-gradient(180deg, #00A0A4, #007C80); box-shadow: 0 6px 16px -8px rgba(0, 124, 128, .9); }
-.dl-plat--teal { background: linear-gradient(180deg, #00A0A4, #007C80); box-shadow: 0 10px 24px -10px rgba(0,124,128,.9); }
-.dl-card--teal { background: var(--tint-teal); border-color: var(--line-teal); } .dl-card--teal .dl-card__head > svg { color: #007C80; }
-.hash-rows__name--teal svg { color: #007C80; }
-.tv-dev--teal { background: var(--tint-teal); border-color: var(--line-teal); } .tv-dev--teal .tv-dev__head svg { color: #007C80; }
-@media (max-width: 900px) { .seg { grid-template-columns: repeat(3, minmax(0, 1fr)); } .seg [role="tab"]:nth-child(4) { border-left: 0; } .seg [role="tab"]:nth-child(n+4) { border-top: 1px solid var(--line-blue); } }
-@media (max-width: 560px) { .seg { grid-template-columns: repeat(2, minmax(0, 1fr)); } .seg [role="tab"]:nth-child(4) { border-left: 1px solid var(--line-blue); } .seg [role="tab"]:nth-child(odd) { border-left: 0; } .seg [role="tab"]:nth-child(n+3) { border-top: 1px solid var(--line-blue); } }
+@media (max-width: 560px) { .seg [role="tab"]:nth-child(5) { grid-column: 1 / -1; } }
 
 /* App Aliadas */
 .nav a { white-space: nowrap; }
