@@ -117,7 +117,7 @@ Válidas una vez publicado y verificado el sitio en `https://herzsa.net/`:
 
 | Plataforma | Versión | Archivo | Origen |
 |---|---|---|---|
-| Android | 1.5.5 | `assets/descargas/HerzSA-TV-1.5.5.apk` (4.7 MB) | `Herzsanet_Iptv_apli/herzsa-tv-android/releases/` |
+| Android | 1.5.9 | `assets/descargas/HerzSA-TV-1.5.9.apk` (4.7 MB) | `Herzsanet_Iptv_apli/herzsa-tv-android/releases/` |
 | Roku | 1.1.2 | `assets/descargas/HerzSA-TV-Roku-1.1.2.zip` (1 MB) | `Herzsanet_Iptv_apli/herzsa-tv-roku/releases/` |
 | Samsung (Tizen) | 1.1.2 | `assets/descargas/HerzSA-TV-Samsung-1.1.2-proyecto.zip` y `.wgt` sin firmar (0.7 MB) | `Herzsanet_Iptv_apli/herzsa-tv-samsung/releases/` |
 | LG (webOS / webOS Hub) | 1.0.0 | `assets/descargas/HerzSA-TV-LG-1.0.0.ipk` (0.8 MB), `HerzSA-TV-LG-Guia-ilustrada.pdf` y `webOS.Dev.Manager_1.99.21_x64_en-US.msi` (14 MB; copia del instalador de github.com/webosbrew/dev-manager-desktop, Apache 2.0) | `Herzsanet_Iptv_apli/herzsa-tv-lg/releases/`; guía con `herzsa-tv-lg/ops/guia/` |
