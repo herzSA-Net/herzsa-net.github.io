@@ -13,6 +13,8 @@ multinet/index.html     MultiNet: roaming entre redes WISP aliadas
 herzsa-tv/index.html    HerzSA TV: app para Roku, inicio de sesión, FAQ
 herzsa-tv/privacidad/   Política de privacidad de la app (texto del responsable)
 herzsa-tv/terminos/     Términos y condiciones de la app (texto del responsable)
+herzsa-net/privacidad/  Política de privacidad de la app HerzSA-Net (la pide Google Play)
+herzsa-net/demostracion/ Videos libres y créditos de demo.m3u (la usan los revisores: no borrar)
 herzsa-tv/soporte/      Soporte técnico de la app
 herzsa-tv/descargar/    Descargas e instrucciones de instalación (Android, Windows, Roku)
 assets/descargas/       APK de Android y ZIP de Roku
