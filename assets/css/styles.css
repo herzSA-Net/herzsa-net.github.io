@@ -1896,3 +1896,10 @@ kbd { font: 700 .82em var(--font); padding: .1em .45em; border: 1px solid var(--
   font-size: .85rem; border: 1px solid var(--border); }
 .aliada__plats svg { width: 16px; height: 16px; }
 @media (max-width: 520px) { .aliada { flex-direction: column; text-align: center; } .aliada__plats { justify-content: center; } }
+
+/* APP MultiNet */
+.mn-logo { border-radius: 50%; object-fit: contain; filter: drop-shadow(0 10px 24px rgba(0,0,0,.45)); }
+.mn-screen { border-radius: 16px; }
+.mn-codigo { display: inline-block; padding: .05rem .55rem; border-radius: 8px; background: #F57C00; color: #fff; letter-spacing: .08em; }
+.mn-cards { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.mn-guia-img { display: block; width: 100%; max-width: 480px; height: auto; margin: 1rem auto; border-radius: 16px; }
